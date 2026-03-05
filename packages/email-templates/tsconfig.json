@@ -1,0 +1,4 @@
+{
+  "extends": "@opensaas/tsconfig/react.json",
+  "include": ["src"]
+}
